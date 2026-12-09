@@ -1,12 +1,12 @@
 {
-    "version": "3.6.1",
+    "version": "3.7.0",
     "description": "Picture upload and management",
     "homepage": "https://piclist.cn/en",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-Setup-3.6.1-x64.exe#/dl.7z",
-            "hash": "f3857d97b87230e8c232d483417dfd3cb0940e72e073dfe8d00914fa630f1701",
+            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-Setup-3.7.0-x64.exe#/dl.7z",
+            "hash": "f15d3450fd450fd1f505d01554a56781d5c06b331a7648129a38fc169130a73a",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse"
